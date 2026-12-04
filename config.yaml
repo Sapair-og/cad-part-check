@@ -1,0 +1,41 @@
+mask:
+  # Stencil masks contain bleed speckle (components of 1-200 px at 12 MP); real parts are >= 3k px.
+  speckle_area_frac: 2.0e-5        # drop label components smaller than this fraction of the image
+
+registration:
+  work_size: 1024                  # long side used for matching / alignment
+  methods: [lightglue, sift]       # identity is always a candidate (renders here are pre-posed)
+  ecc_refine: true                 # ECC on gradient magnitude, seeded by the best candidate
+  ransac_px: 3.0
+  min_inliers: 15
+  edge_trunc_px: 20                # cap per-edge-pixel distance in the alignment cost
+
+scoring:
+  min_area_frac: 1.0e-4            # parts covering less of the image are "too small to judge"
+  erode_frac: 0.05                 # erosion = frac * sqrt(area), keeps clear of misaligned borders
+  ring_frac: 0.35                  # width of the surrounding ring for the background test
+  edge_tol_frac: 0.04              # chamfer tolerance for edge overlap
+  # Weights/thresholds chosen on the 5 given samples with by-eye ground truth (tools/calibrate.py, README):
+  # semantic separates best, structure catches erased parts (recall 0), background overlaps between
+  # present and absent (absent Bolts_M8_2 0.57 > present side bolts 0.20) so it is kept but disabled.
+  signals:                         # weights; 0 disables a signal
+    semantic: 2.0
+    structure: 1.0
+    background: 0.0
+  semantic_margin: 0.10            # DINO margin (part-vs-CAD minus ring-vs-CAD) that maps to score 1.0
+  consistency:                     # sibling outlier gate (multiplies the score; never raises it)
+    enabled: true
+    start: 0.15                    # present parts exceed their family median by <= 0.16,
+    end: 0.35                      # erased / painted-over parts by >= 0.33
+  background_scale: 0.50
+  thresholds:                      # known-absent parts score <= 0.37, clearly present >= 0.66;
+    present: 0.55                  # parts in between (edge-on side bolts, 0.44) are reported UNCERTAIN
+    absent: 0.40
+
+model:
+  dino: facebook/dinov2-small
+  crop_px: 448
+  cache_dir: .cache                # model weights are downloaded once into ./.cache
+
+viz:
+  width: 1400

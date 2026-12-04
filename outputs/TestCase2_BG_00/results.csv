@@ -1,0 +1,33 @@
+part,value,status,score,area_px,reason,semantic,structure,sem_part,sem_ring,edge_recall,consistency,sib_real,sib_cad,sib_excess
+Side cover 2,1,UNCERTAIN,,0,not visible in CAD view,,,,,,,,,
+Large_washer-2,3,UNCERTAIN,,0,not visible in CAD view,,,,,,,,,
+Large_washer-3,4,UNCERTAIN,,0,not visible in CAD view,,,,,,,,,
+Large_washer-4,5,UNCERTAIN,,0,not visible in CAD view,,,,,,,,,
+Large_washer-5,6,UNCERTAIN,,0,not visible in CAD view,,,,,,,,,
+Large_washer-1,7,UNCERTAIN,,0,not visible in CAD view,,,,,,,,,
+Small_Washer_2,8,UNCERTAIN,,0,not visible in CAD view,,,,,,,,,
+Small_Washer_1,9,UNCERTAIN,,0,not visible in CAD view,,,,,,,,,
+Nuts_M10_5,10,UNCERTAIN,,0,not visible in CAD view,,,,,,,,,
+Nuts_M10_4,11,UNCERTAIN,,0,not visible in CAD view,,,,,,,,,
+Nuts_M10_3,12,UNCERTAIN,,0,not visible in CAD view,,,,,,,,,
+Nuts_M10_2,13,UNCERTAIN,,0,not visible in CAD view,,,,,,,,,
+Nuts_M10_1,14,UNCERTAIN,,0,not visible in CAD view,,,,,,,,,
+Bolts_M10_4,16,UNCERTAIN,,0,not visible in CAD view,,,,,,,,,
+Bolts_M10_3,17,UNCERTAIN,,0,not visible in CAD view,,,,,,,,,
+Bolts_M10_2,18,UNCERTAIN,,0,not visible in CAD view,,,,,,,,,
+Nuts_M8_6,20,UNCERTAIN,,0,not visible in CAD view,,,,,,,,,
+Nuts_M8_5,21,UNCERTAIN,,0,not visible in CAD view,,,,,,,,,
+Nuts_M8_4,22,UNCERTAIN,,0,not visible in CAD view,,,,,,,,,
+Nuts_M8_3,23,UNCERTAIN,,0,not visible in CAD view,,,,,,,,,
+Nuts_M8_2,24,UNCERTAIN,,0,not visible in CAD view,,,,,,,,,
+Nuts_M8_1,25,UNCERTAIN,,0,not visible in CAD view,,,,,,,,,
+Bolts_M8_6,26,UNCERTAIN,,0,not visible in CAD view,,,,,,,,,
+Bolts_M8_5,27,UNCERTAIN,,0,not visible in CAD view,,,,,,,,,
+Side cover-1,2,PRESENT,0.957,543870,,1.0,0.8711,0.5769,0.3992,0.8711,,,,
+Bolts_M10_5,15,UNCERTAIN,0.4382,4079,,0.5416,0.2313,0.5939,0.5855,0.2313,,,,
+Bolts_M10_1,19,UNCERTAIN,0.4506,4715,,0.6266,0.0986,0.5411,0.5158,0.0986,,,,
+Bolts_M8_4,28,PRESENT,0.6747,11900,,0.7139,0.5962,0.4385,0.3957,0.5962,1.0,0.7536,0.9817,0.0136
+Bolts_M8_3,29,PRESENT,0.7122,11580,,0.7847,0.5671,0.549,0.492,0.5671,1.0,0.734,0.9628,0.0142
+Bolts_M8_2,30,ABSENT,0.3666,12172,,0.4679,0.1639,0.4252,0.4316,0.1639,1.0,0.7772,0.9416,-0.0502
+Bolts_M8_1,31,ABSENT,0.2952,12333,,0.4075,0.0707,0.4441,0.4626,0.0707,1.0,0.7788,0.9798,-0.0136
+Box,32,PRESENT,0.9919,1683406,,1.0,0.9756,0.6746,0.2467,0.9756,,,,

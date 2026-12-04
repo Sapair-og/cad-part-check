@@ -1,0 +1,65 @@
+sample,part,status,score
+TestCase1_BG_00,box,PRESENT,0.998
+TestCase1_BG_00,large_washer_5,PRESENT,0.7286
+TestCase1_BG_00,large_washer_4,PRESENT,0.726
+TestCase1_BG_00,large_washer_3,PRESENT,0.6884
+TestCase1_BG_00,large_washer_2,PRESENT,0.7601
+TestCase1_BG_00,large_washer_1,PRESENT,0.7987
+TestCase1_BG_00,M8_nuts_3,PRESENT,0.7717
+TestCase1_BG_00,hex nut style 1 gradeab_iso-7_BRep_1.019,PRESENT,0.747
+TestCase1_BG_00,hex nut style 1 gradeab_iso-7_BRep_1.020,PRESENT,0.8184
+TestCase1_BG_00,hex nut style 1 gradeab_iso-7_BRep_1.021,PRESENT,0.8185
+TestCase1_BG_00,hex nut style 1 gradeab_iso-7_BRep_1.017,PRESENT,0.814
+TestCase1_BG_00,hex nut style 1 gradeab_iso-7_BRep_1.018,PRESENT,0.8091
+TestCase1_BG_00,hex nut style 1 gradeab_iso-7_BRep_1.003,ABSENT,0.0179
+TestCase1_BG_00,hex nut style 1 gradeab_iso-7_BRep_1.028,PRESENT,0.848
+TestCase1_BG_00_TestImage,box,PRESENT,0.9883
+TestCase1_BG_00_TestImage,large_washer_5,PRESENT,0.7259
+TestCase1_BG_00_TestImage,large_washer_4,PRESENT,0.7239
+TestCase1_BG_00_TestImage,large_washer_3,PRESENT,0.6851
+TestCase1_BG_00_TestImage,large_washer_2,PRESENT,0.7709
+TestCase1_BG_00_TestImage,large_washer_1,ABSENT,0.0
+TestCase1_BG_00_TestImage,M8_nuts_3,PRESENT,0.7756
+TestCase1_BG_00_TestImage,hex nut style 1 gradeab_iso-7_BRep_1.019,PRESENT,0.8001
+TestCase1_BG_00_TestImage,hex nut style 1 gradeab_iso-7_BRep_1.020,PRESENT,0.8195
+TestCase1_BG_00_TestImage,hex nut style 1 gradeab_iso-7_BRep_1.021,ABSENT,0.0
+TestCase1_BG_00_TestImage,hex nut style 1 gradeab_iso-7_BRep_1.017,PRESENT,0.8149
+TestCase1_BG_00_TestImage,hex nut style 1 gradeab_iso-7_BRep_1.018,PRESENT,0.8168
+TestCase1_BG_00_TestImage,hex nut style 1 gradeab_iso-7_BRep_1.003,ABSENT,0.0169
+TestCase1_BG_00_TestImage,hex nut style 1 gradeab_iso-7_BRep_1.028,PRESENT,0.8488
+TestCase1_BG_00_TestImage2,box,PRESENT,0.9975
+TestCase1_BG_00_TestImage2,large_washer_5,PRESENT,0.7312
+TestCase1_BG_00_TestImage2,large_washer_4,PRESENT,0.7284
+TestCase1_BG_00_TestImage2,large_washer_3,PRESENT,0.6622
+TestCase1_BG_00_TestImage2,large_washer_2,PRESENT,0.734
+TestCase1_BG_00_TestImage2,large_washer_1,ABSENT,0.0
+TestCase1_BG_00_TestImage2,M8_nuts_3,PRESENT,0.7755
+TestCase1_BG_00_TestImage2,hex nut style 1 gradeab_iso-7_BRep_1.019,PRESENT,0.801
+TestCase1_BG_00_TestImage2,hex nut style 1 gradeab_iso-7_BRep_1.020,PRESENT,0.822
+TestCase1_BG_00_TestImage2,hex nut style 1 gradeab_iso-7_BRep_1.021,PRESENT,0.6165
+TestCase1_BG_00_TestImage2,hex nut style 1 gradeab_iso-7_BRep_1.017,PRESENT,0.8102
+TestCase1_BG_00_TestImage2,hex nut style 1 gradeab_iso-7_BRep_1.018,PRESENT,0.8183
+TestCase1_BG_00_TestImage2,hex nut style 1 gradeab_iso-7_BRep_1.003,ABSENT,0.0155
+TestCase1_BG_00_TestImage2,hex nut style 1 gradeab_iso-7_BRep_1.028,PRESENT,0.8501
+TestCase1_BG_00_TestImage3,box,PRESENT,0.998
+TestCase1_BG_00_TestImage3,large_washer_5,PRESENT,0.7276
+TestCase1_BG_00_TestImage3,large_washer_4,PRESENT,0.7187
+TestCase1_BG_00_TestImage3,large_washer_3,PRESENT,0.6879
+TestCase1_BG_00_TestImage3,large_washer_2,PRESENT,0.7406
+TestCase1_BG_00_TestImage3,large_washer_1,PRESENT,0.7983
+TestCase1_BG_00_TestImage3,M8_nuts_3,PRESENT,0.7788
+TestCase1_BG_00_TestImage3,hex nut style 1 gradeab_iso-7_BRep_1.019,PRESENT,0.7583
+TestCase1_BG_00_TestImage3,hex nut style 1 gradeab_iso-7_BRep_1.020,PRESENT,0.8211
+TestCase1_BG_00_TestImage3,hex nut style 1 gradeab_iso-7_BRep_1.021,PRESENT,0.821
+TestCase1_BG_00_TestImage3,hex nut style 1 gradeab_iso-7_BRep_1.017,ABSENT,0.0793
+TestCase1_BG_00_TestImage3,hex nut style 1 gradeab_iso-7_BRep_1.018,PRESENT,0.8077
+TestCase1_BG_00_TestImage3,hex nut style 1 gradeab_iso-7_BRep_1.003,ABSENT,0.0235
+TestCase1_BG_00_TestImage3,hex nut style 1 gradeab_iso-7_BRep_1.028,PRESENT,0.8502
+TestCase2_BG_00,Side cover-1,PRESENT,0.957
+TestCase2_BG_00,Bolts_M10_5,UNCERTAIN,0.4382
+TestCase2_BG_00,Bolts_M10_1,UNCERTAIN,0.4506
+TestCase2_BG_00,Bolts_M8_4,PRESENT,0.6747
+TestCase2_BG_00,Bolts_M8_3,PRESENT,0.7122
+TestCase2_BG_00,Bolts_M8_2,ABSENT,0.3666
+TestCase2_BG_00,Bolts_M8_1,ABSENT,0.2952
+TestCase2_BG_00,Box,PRESENT,0.9919

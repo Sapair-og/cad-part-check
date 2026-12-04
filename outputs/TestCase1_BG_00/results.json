@@ -1,0 +1,406 @@
+{
+ "sample": "TestCase1_BG_00",
+ "real": "C:\\Users\\Yashvardhan Singh\\claude-workspace\\cad-part-check\\data\\TestCase1\\BG_00.png",
+ "registration": {
+  "method": "identity+ecc",
+  "edge_cost_px": 14.286,
+  "inliers": 0,
+  "candidates": {
+   "identity": 14.618,
+   "identity+ecc": 14.286
+  },
+  "H": [
+   [
+    0.984569,
+    -0.013793,
+    -4.069381
+   ],
+   [
+    -0.014368,
+    0.95636,
+    41.241108
+   ],
+   [
+    -6e-06,
+    -1.3e-05,
+    1.0
+   ]
+  ]
+ },
+ "parts": [
+  {
+   "part": "side_cover",
+   "value": 1,
+   "status": "UNCERTAIN",
+   "score": null,
+   "area_px": 0,
+   "reason": "not visible in CAD view"
+  },
+  {
+   "part": "slanted_plate",
+   "value": 3,
+   "status": "UNCERTAIN",
+   "score": null,
+   "area_px": 0,
+   "reason": "not visible in CAD view"
+  },
+  {
+   "part": "small_washer_2",
+   "value": 4,
+   "status": "UNCERTAIN",
+   "score": null,
+   "area_px": 0,
+   "reason": "not visible in CAD view"
+  },
+  {
+   "part": "small_washer_1",
+   "value": 5,
+   "status": "UNCERTAIN",
+   "score": null,
+   "area_px": 0,
+   "reason": "not visible in CAD view"
+  },
+  {
+   "part": "M10_nuts_5",
+   "value": 11,
+   "status": "UNCERTAIN",
+   "score": null,
+   "area_px": 0,
+   "reason": "not visible in CAD view"
+  },
+  {
+   "part": "M10_nuts_4",
+   "value": 12,
+   "status": "UNCERTAIN",
+   "score": null,
+   "area_px": 0,
+   "reason": "not visible in CAD view"
+  },
+  {
+   "part": "M10_nuts_3",
+   "value": 13,
+   "status": "UNCERTAIN",
+   "score": null,
+   "area_px": 0,
+   "reason": "not visible in CAD view"
+  },
+  {
+   "part": "M10_nuts_2",
+   "value": 14,
+   "status": "UNCERTAIN",
+   "score": null,
+   "area_px": 0,
+   "reason": "not visible in CAD view"
+  },
+  {
+   "part": "M10_nuts_1",
+   "value": 15,
+   "status": "UNCERTAIN",
+   "score": null,
+   "area_px": 0,
+   "reason": "not visible in CAD view"
+  },
+  {
+   "part": "M8_nuts_6",
+   "value": 17,
+   "status": "UNCERTAIN",
+   "score": null,
+   "area_px": 0,
+   "reason": "not visible in CAD view"
+  },
+  {
+   "part": "M8_nuts_5",
+   "value": 18,
+   "status": "UNCERTAIN",
+   "score": null,
+   "area_px": 0,
+   "reason": "not visible in CAD view"
+  },
+  {
+   "part": "M8_nuts_4",
+   "value": 19,
+   "status": "UNCERTAIN",
+   "score": null,
+   "area_px": 0,
+   "reason": "not visible in CAD view"
+  },
+  {
+   "part": "M8_nuts_1",
+   "value": 20,
+   "status": "UNCERTAIN",
+   "score": null,
+   "area_px": 0,
+   "reason": "not visible in CAD view"
+  },
+  {
+   "part": "M8_nuts_2",
+   "value": 21,
+   "status": "UNCERTAIN",
+   "score": null,
+   "area_px": 0,
+   "reason": "not visible in CAD view"
+  },
+  {
+   "part": "hex nut style 1 gradeab_iso-7_BRep_1.004",
+   "value": 28,
+   "status": "UNCERTAIN",
+   "score": null,
+   "area_px": 0,
+   "reason": "not visible in CAD view"
+  },
+  {
+   "part": "hex nut style 1 gradeab_iso-7_BRep_1.001",
+   "value": 29,
+   "status": "UNCERTAIN",
+   "score": null,
+   "area_px": 0,
+   "reason": "not visible in CAD view"
+  },
+  {
+   "part": "hex nut style 1 gradeab_iso-7_BRep_1.002",
+   "value": 30,
+   "status": "UNCERTAIN",
+   "score": null,
+   "area_px": 0,
+   "reason": "not visible in CAD view"
+  },
+  {
+   "part": "hex nut style 1 gradeab_iso-7_BRep_1.027",
+   "value": 31,
+   "status": "UNCERTAIN",
+   "score": null,
+   "area_px": 0,
+   "reason": "not visible in CAD view"
+  },
+  {
+   "part": "box",
+   "value": 2,
+   "status": "PRESENT",
+   "score": 0.998,
+   "area_px": 2740571,
+   "reason": "",
+   "semantic": 1.0,
+   "structure": 0.9939,
+   "sem_part": 0.8876,
+   "sem_ring": 0.0766,
+   "edge_recall": 0.9939
+  },
+  {
+   "part": "large_washer_5",
+   "value": 6,
+   "status": "PRESENT",
+   "score": 0.7286,
+   "area_px": 14603,
+   "reason": "",
+   "semantic": 1.0,
+   "structure": 0.1857,
+   "consistency": 1.0,
+   "sib_real": 0.8374,
+   "sib_cad": 0.9315,
+   "sib_excess": 0.054,
+   "sem_part": 0.6136,
+   "sem_ring": 0.4793,
+   "edge_recall": 0.1857
+  },
+  {
+   "part": "large_washer_4",
+   "value": 7,
+   "status": "PRESENT",
+   "score": 0.726,
+   "area_px": 25536,
+   "reason": "",
+   "semantic": 1.0,
+   "structure": 0.178,
+   "consistency": 1.0,
+   "sib_real": 0.9029,
+   "sib_cad": 0.9289,
+   "sib_excess": -0.0142,
+   "sem_part": 0.6667,
+   "sem_ring": 0.4725,
+   "edge_recall": 0.178
+  },
+  {
+   "part": "large_washer_3",
+   "value": 8,
+   "status": "PRESENT",
+   "score": 0.6884,
+   "area_px": 13405,
+   "reason": "",
+   "semantic": 0.9183,
+   "structure": 0.2287,
+   "consistency": 1.0,
+   "sib_real": 0.8851,
+   "sib_cad": 0.9252,
+   "sib_excess": 0.0,
+   "sem_part": 0.6326,
+   "sem_ring": 0.5489,
+   "edge_recall": 0.2287
+  },
+  {
+   "part": "large_washer_2",
+   "value": 9,
+   "status": "PRESENT",
+   "score": 0.7601,
+   "area_px": 17731,
+   "reason": "",
+   "semantic": 0.9849,
+   "structure": 0.3105,
+   "consistency": 1.0,
+   "sib_real": 0.7818,
+   "sib_cad": 0.8863,
+   "sib_excess": 0.0644,
+   "sem_part": 0.6191,
+   "sem_ring": 0.5221,
+   "edge_recall": 0.3105
+  },
+  {
+   "part": "large_washer_1",
+   "value": 10,
+   "status": "PRESENT",
+   "score": 0.7987,
+   "area_px": 24162,
+   "reason": "",
+   "semantic": 1.0,
+   "structure": 0.3962,
+   "consistency": 1.0,
+   "sib_real": 0.9054,
+   "sib_cad": 0.9119,
+   "sib_excess": -0.0337,
+   "sem_part": 0.7394,
+   "sem_ring": 0.6345,
+   "edge_recall": 0.3962
+  },
+  {
+   "part": "M8_nuts_3",
+   "value": 16,
+   "status": "PRESENT",
+   "score": 0.7717,
+   "area_px": 6604,
+   "reason": "",
+   "semantic": 1.0,
+   "structure": 0.3151,
+   "sem_part": 0.707,
+   "sem_ring": 0.5816,
+   "edge_recall": 0.3151
+  },
+  {
+   "part": "hex nut style 1 gradeab_iso-7_BRep_1.019",
+   "value": 22,
+   "status": "PRESENT",
+   "score": 0.747,
+   "area_px": 21702,
+   "reason": "",
+   "semantic": 0.94,
+   "structure": 0.361,
+   "consistency": 1.0,
+   "sib_real": 0.8388,
+   "sib_cad": 0.8864,
+   "sib_excess": 0.0,
+   "sem_part": 0.4986,
+   "sem_ring": 0.4106,
+   "edge_recall": 0.361
+  },
+  {
+   "part": "hex nut style 1 gradeab_iso-7_BRep_1.020",
+   "value": 23,
+   "status": "PRESENT",
+   "score": 0.8184,
+   "area_px": 25889,
+   "reason": "",
+   "semantic": 1.0,
+   "structure": 0.4553,
+   "consistency": 1.0,
+   "sib_real": 0.8579,
+   "sib_cad": 0.8841,
+   "sib_excess": -0.0213,
+   "sem_part": 0.4704,
+   "sem_ring": 0.3134,
+   "edge_recall": 0.4553
+  },
+  {
+   "part": "hex nut style 1 gradeab_iso-7_BRep_1.021",
+   "value": 24,
+   "status": "PRESENT",
+   "score": 0.8185,
+   "area_px": 31699,
+   "reason": "",
+   "semantic": 1.0,
+   "structure": 0.4554,
+   "consistency": 1.0,
+   "sib_real": 0.8796,
+   "sib_cad": 0.8983,
+   "sib_excess": -0.0289,
+   "sem_part": 0.6224,
+   "sem_ring": 0.4421,
+   "edge_recall": 0.4554
+  },
+  {
+   "part": "hex nut style 1 gradeab_iso-7_BRep_1.017",
+   "value": 25,
+   "status": "PRESENT",
+   "score": 0.814,
+   "area_px": 31824,
+   "reason": "",
+   "semantic": 1.0,
+   "structure": 0.4419,
+   "consistency": 1.0,
+   "sib_real": 0.8059,
+   "sib_cad": 0.8612,
+   "sib_excess": 0.0078,
+   "sem_part": 0.6493,
+   "sem_ring": 0.3308,
+   "edge_recall": 0.4419
+  },
+  {
+   "part": "hex nut style 1 gradeab_iso-7_BRep_1.018",
+   "value": 26,
+   "status": "PRESENT",
+   "score": 0.8091,
+   "area_px": 21194,
+   "reason": "",
+   "semantic": 1.0,
+   "structure": 0.4273,
+   "consistency": 1.0,
+   "sib_real": 0.8266,
+   "sib_cad": 0.8852,
+   "sib_excess": 0.0111,
+   "sem_part": 0.5129,
+   "sem_ring": 0.336,
+   "edge_recall": 0.4273
+  },
+  {
+   "part": "hex nut style 1 gradeab_iso-7_BRep_1.003",
+   "value": 27,
+   "status": "ABSENT",
+   "score": 0.0179,
+   "area_px": 3138,
+   "reason": "",
+   "semantic": 0.0,
+   "structure": 0.0537,
+   "consistency": 1.0,
+   "sib_real": 0.352,
+   "sib_cad": 0.5224,
+   "sib_excess": 0.1228,
+   "sem_part": 0.3573,
+   "sem_ring": 0.4862,
+   "edge_recall": 0.0537
+  },
+  {
+   "part": "hex nut style 1 gradeab_iso-7_BRep_1.028",
+   "value": 32,
+   "status": "PRESENT",
+   "score": 0.848,
+   "area_px": 5644,
+   "reason": "",
+   "semantic": 1.0,
+   "structure": 0.5441,
+   "consistency": 1.0,
+   "sib_real": 0.4752,
+   "sib_cad": 0.3291,
+   "sib_excess": -0.1937,
+   "sem_part": 0.7171,
+   "sem_ring": 0.4989,
+   "edge_recall": 0.5441
+  }
+ ]
+}

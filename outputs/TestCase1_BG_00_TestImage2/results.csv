@@ -1,0 +1,33 @@
+part,value,status,score,area_px,reason,semantic,structure,sem_part,sem_ring,edge_recall,consistency,sib_real,sib_cad,sib_excess
+side_cover,1,UNCERTAIN,,0,not visible in CAD view,,,,,,,,,
+slanted_plate,3,UNCERTAIN,,0,not visible in CAD view,,,,,,,,,
+small_washer_2,4,UNCERTAIN,,0,not visible in CAD view,,,,,,,,,
+small_washer_1,5,UNCERTAIN,,0,not visible in CAD view,,,,,,,,,
+M10_nuts_5,11,UNCERTAIN,,0,not visible in CAD view,,,,,,,,,
+M10_nuts_4,12,UNCERTAIN,,0,not visible in CAD view,,,,,,,,,
+M10_nuts_3,13,UNCERTAIN,,0,not visible in CAD view,,,,,,,,,
+M10_nuts_2,14,UNCERTAIN,,0,not visible in CAD view,,,,,,,,,
+M10_nuts_1,15,UNCERTAIN,,0,not visible in CAD view,,,,,,,,,
+M8_nuts_6,17,UNCERTAIN,,0,not visible in CAD view,,,,,,,,,
+M8_nuts_5,18,UNCERTAIN,,0,not visible in CAD view,,,,,,,,,
+M8_nuts_4,19,UNCERTAIN,,0,not visible in CAD view,,,,,,,,,
+M8_nuts_1,20,UNCERTAIN,,0,not visible in CAD view,,,,,,,,,
+M8_nuts_2,21,UNCERTAIN,,0,not visible in CAD view,,,,,,,,,
+hex nut style 1 gradeab_iso-7_BRep_1.004,28,UNCERTAIN,,0,not visible in CAD view,,,,,,,,,
+hex nut style 1 gradeab_iso-7_BRep_1.001,29,UNCERTAIN,,0,not visible in CAD view,,,,,,,,,
+hex nut style 1 gradeab_iso-7_BRep_1.002,30,UNCERTAIN,,0,not visible in CAD view,,,,,,,,,
+hex nut style 1 gradeab_iso-7_BRep_1.027,31,UNCERTAIN,,0,not visible in CAD view,,,,,,,,,
+box,2,PRESENT,0.9975,2739815,,1.0,0.9925,0.8826,0.0753,0.9925,,,,
+large_washer_5,6,PRESENT,0.7312,14617,,1.0,0.1936,0.6056,0.4764,0.1936,1.0,0.8044,0.9333,0.0
+large_washer_4,7,PRESENT,0.7284,25558,,1.0,0.1851,0.668,0.4738,0.1851,1.0,0.8765,0.9234,-0.0819
+large_washer_3,8,PRESENT,0.6622,13415,,0.8714,0.2439,0.6187,0.5444,0.2439,1.0,0.873,0.8878,-0.1141
+large_washer_2,9,PRESENT,0.734,17751,,0.9527,0.2964,0.6217,0.5311,0.2964,1.0,0.7271,0.8801,0.0241
+large_washer_1,10,ABSENT,0.0,24106,,0.8057,0.4439,0.532,0.4708,0.4439,0.0,0.4511,0.9323,0.3522
+M8_nuts_3,16,PRESENT,0.7755,6607,,1.0,0.3265,0.7197,0.5999,0.3265,,,,
+hex nut style 1 gradeab_iso-7_BRep_1.019,22,PRESENT,0.801,21700,,1.0,0.4029,0.5274,0.4242,0.4029,1.0,0.798,0.8755,0.0
+hex nut style 1 gradeab_iso-7_BRep_1.020,23,PRESENT,0.822,25881,,1.0,0.4661,0.523,0.3332,0.4661,1.0,0.8234,0.8922,-0.0087
+hex nut style 1 gradeab_iso-7_BRep_1.021,24,PRESENT,0.6165,31656,,1.0,0.6048,0.5451,0.4124,0.6048,0.71,0.6112,0.8967,0.208
+hex nut style 1 gradeab_iso-7_BRep_1.017,25,PRESENT,0.8102,31847,,1.0,0.4306,0.6522,0.3314,0.4306,1.0,0.7984,0.8663,-0.0097
+hex nut style 1 gradeab_iso-7_BRep_1.018,26,PRESENT,0.8183,21189,,1.0,0.4548,0.5144,0.346,0.4548,1.0,0.7872,0.8857,0.021
+hex nut style 1 gradeab_iso-7_BRep_1.003,27,ABSENT,0.0155,3132,,0.0,0.0466,0.3594,0.4832,0.0466,1.0,0.4093,0.5105,0.0236
+hex nut style 1 gradeab_iso-7_BRep_1.028,32,PRESENT,0.8501,5640,,1.0,0.5504,0.7147,0.4951,0.5504,1.0,0.4712,0.3322,-0.2166
